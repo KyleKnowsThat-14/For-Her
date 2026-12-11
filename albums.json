@@ -1,0 +1,37 @@
+{
+  "albums": [
+    {
+      "id": "2026-10-19",
+      "date": "2026-10-19",
+      "title": "A little October day",
+      "description": "A day worth keeping close.",
+      "cover": "albums/2026-10-19/cover.jpg",
+      "photos": [
+        { "src": "albums/2026-10-19/cover.jpg", "caption": "Our favorite moment" },
+        { "src": "albums/2026-10-19/photo-02.jpg", "caption": "One for the memories" },
+        { "src": "albums/2026-10-19/photo-03.jpg", "caption": "Just us" }
+      ]
+    },
+    {
+      "id": "2026-09-27",
+      "date": "2026-09-27",
+      "title": "A day out together",
+      "description": "Little adventures, big feelings.",
+      "cover": "albums/2026-09-27/cover.jpg",
+      "photos": [
+        { "src": "albums/2026-09-27/cover.jpg", "caption": "Our day out" },
+        { "src": "albums/2026-09-27/photo-02.jpg", "caption": "A happy little moment" }
+      ]
+    },
+    {
+      "id": "2026-08-11",
+      "date": "2026-08-11",
+      "title": "One to remember",
+      "description": "Another page in our story.",
+      "cover": "albums/2026-08-11/cover.jpg",
+      "photos": [
+        { "src": "albums/2026-08-11/cover.jpg", "caption": "A memory we made" }
+      ]
+    }
+  ]
+}
