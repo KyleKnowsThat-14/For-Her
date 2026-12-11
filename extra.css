@@ -102,11 +102,3 @@
   .bloom-scene.no-bouquet.open .bloom-garden { opacity: 1; }
 }
 
-/* FIX: Always show the letter on mobile */
-@media (max-width: 768px) {
-    .letter-intro .reveal {
-        opacity: 1 !important;
-        transform: none !important;
-        visibility: visible !important;
-    }
-}
